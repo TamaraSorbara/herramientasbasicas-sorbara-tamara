@@ -1,2 +1,22 @@
 # herramientasbasicas-sorbara-tamara
 Trabajo Final Integrador - Herramientas básicas para el Análisis de Datos (UTN)
+## Descripción del proyecto
+
+Este proyecto corresponde al Trabajo Final Integrador del curso Herramientas Básicas para el Análisis de Datos de UTN.
+
+El objetivo es analizar un conjunto de datos de ventas minoristas (Online Retail), realizando tareas de limpieza, transformación y análisis de datos.
+
+## Herramientas utilizadas
+
+- Python
+- Google Colab
+- Power BI
+- GitHub
+
+## Desarrollo del proyecto
+
+- Exploración y limpieza de datos.
+- Tratamiento de valores nulos y registros duplicados.
+- Transformación de variables y creación de nuevas columnas.
+- Análisis de ventas.
+- Desarrollo de un dashboard interactivo en Power BI.
