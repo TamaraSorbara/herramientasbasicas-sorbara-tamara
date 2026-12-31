@@ -25,3 +25,6 @@ Dataset utilizado
 
 Se trabajó con el dataset Online Retail, que contiene registros de transacciones de ventas minoristas. Este conjunto de datos permite analizar el comportamiento de las ventas, su evolución mensual y la distribución por país.
 Fuente de referencia: [Online Retail – UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online+retail)
+
+## Archivos del proyecto
+- [Notebook de análisis en Python] 
