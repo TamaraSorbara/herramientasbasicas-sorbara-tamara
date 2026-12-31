@@ -21,8 +21,8 @@ El objetivo es analizar un conjunto de datos de ventas minoristas (Online Retail
 - Transformación de variables y creación de nuevas columnas.
 - Análisis de ventas.
 - Desarrollo de un dashboard interactivo en Power BI.
-Dataset utilizado
 
+## Dataset utilizado
 Se trabajó con el dataset Online Retail, que contiene registros de transacciones de ventas minoristas. Este conjunto de datos permite analizar el comportamiento de las ventas, su evolución mensual y la distribución por país.
 Fuente de referencia: [Online Retail – UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online+retail)
 
