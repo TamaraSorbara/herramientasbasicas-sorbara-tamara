@@ -28,4 +28,4 @@ Fuente de referencia: [Online Retail – UCI Machine Learning Repository](https:
 
 ## Archivos del proyecto
 - [Notebook de análisis en Python](https://github.com/TamaraSorbara/herramientasbasicas-sorbara-tamara/blob/main/notebooks/Trabajo_Final_Integrador_Analisis_de_Datos_UTN.ipynb)
-- 
+- https://github.com/TamaraSorbara/herramientasbasicas-sorbara-tamara/blob/main/dashboard/T.%20Final%20UTN%20Power%20BI%20DIC26.pbix
