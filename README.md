@@ -26,6 +26,11 @@ El objetivo es analizar un conjunto de datos de ventas minoristas (Online Retail
 Se trabajó con el dataset Online Retail, que contiene registros de transacciones de ventas minoristas. Este conjunto de datos permite analizar el comportamiento de las ventas, su evolución mensual y la distribución por país.
 Fuente de referencia: [Online Retail – UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online+retail)
 
+## Resultados del análisis
+A partir del análisis realizado se obtuvo información sobre el comportamiento de las ventas minoristas. Se pudo observar la evolución de las ventas a lo largo del tiempo y su distribución según los distintos países.
+
+También se identificaron indicadores generales que permiten tener una visión resumida de la actividad comercial. El dashboard desarrollado en Power BI reúne estos resultados mediante tarjetas, gráficos y filtros interactivos, facilitando la exploración de los datos y la interpretación de la información.
+
 ## Archivos del proyecto
 - [Notebook de análisis en Python](https://github.com/TamaraSorbara/herramientasbasicas-sorbara-tamara/blob/main/notebooks/Trabajo_Final_Integrador_Analisis_de_Datos_UTN.ipynb)
 - https://github.com/TamaraSorbara/herramientasbasicas-sorbara-tamara/blob/main/dashboard/T.%20Final%20UTN%20Power%20BI%20DIC26.pbix
