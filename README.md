@@ -27,4 +27,5 @@ Se trabajó con el dataset Online Retail, que contiene registros de transaccione
 Fuente de referencia: [Online Retail – UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online+retail)
 
 ## Archivos del proyecto
-- [Notebook de análisis en Python] 
+- [Notebook de análisis en Python](https://github.com/TamaraSorbara/herramientasbasicas-sorbara-tamara/blob/main/notebooks/Trabajo_Final_Integrador_Analisis_de_Datos_UTN.ipynb)
+- 
