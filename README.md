@@ -38,4 +38,4 @@ Este trabajo permitió integrar los conocimientos adquiridos durante el curso, a
 
 ## Archivos del proyecto
 - [Notebook de análisis en Python](https://github.com/TamaraSorbara/herramientasbasicas-sorbara-tamara/blob/main/notebooks/Trabajo_Final_Integrador_Analisis_de_Datos_UTN.ipynb)
-- https://github.com/TamaraSorbara/herramientasbasicas-sorbara-tamara/blob/main/dashboard/T.%20Final%20UTN%20Power%20BI%20DIC26.pbix
+  - [Dashboard interactivo en Power BI](https://github.com/TamaraSorbara/herramientasbasicas-sorbara-tamara/blob/main/dashboard/T.%20Final%20UTN%20Power%20BI%20DIC26.pbix)
