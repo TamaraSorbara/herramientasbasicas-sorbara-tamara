@@ -27,6 +27,7 @@ El objetivo es analizar un conjunto de datos de ventas minoristas (Online Retail
 ## Dataset utilizado
 Se trabajó con el dataset Online Retail, que contiene registros de transacciones de ventas minoristas. Este conjunto de datos permite analizar el comportamiento de las ventas, su evolución mensual y la distribución por país.
 Fuente de referencia: [Online Retail – UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online+retail)
+Archivo original utilizado: [Online Retail.csv (dataset original)](https://drive.google.com/file/d/1hkERo-gfOumR-nSTXg6Tri1ayQgWPt7s/view?usp=sharing)
 
 ## Resultados del análisis
 A partir del análisis realizado se obtuvo información sobre el comportamiento de las ventas minoristas. Se pudo observar la evolución de las ventas a lo largo del tiempo y su distribución según los distintos países.
