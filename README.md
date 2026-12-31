@@ -32,6 +32,9 @@ A partir del análisis realizado se obtuvo información sobre el comportamiento 
 
 También se identificaron indicadores generales que permiten tener una visión resumida de la actividad comercial. El dashboard desarrollado en Power BI reúne estos resultados mediante tarjetas, gráficos y filtros interactivos, facilitando la exploración de los datos y la interpretación de la información.
 
+## Conclusiones
+Este trabajo permitió integrar los conocimientos adquiridos durante el curso, aplicando herramientas de análisis y visualización de datos en un caso real de ventas minoristas. El desarrollo del proyecto permitió comprender la importancia de la limpieza y preparación de los datos para obtener información confiable y presentarla de manera clara mediante un dashboard interactivo.
+
 ## Archivos del proyecto
 - [Notebook de análisis en Python](https://github.com/TamaraSorbara/herramientasbasicas-sorbara-tamara/blob/main/notebooks/Trabajo_Final_Integrador_Analisis_de_Datos_UTN.ipynb)
 - https://github.com/TamaraSorbara/herramientasbasicas-sorbara-tamara/blob/main/dashboard/T.%20Final%20UTN%20Power%20BI%20DIC26.pbix
